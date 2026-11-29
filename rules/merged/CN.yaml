@@ -15,6 +15,7 @@ payload:
 - DOMAIN,chuangcachecdnoversea-tw.inter.iqiyi.com
 - DOMAIN,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv
 - DOMAIN,client.hikarifield.co.jp
+- DOMAIN,cn.download.nvidia.com
 - DOMAIN,config.cmpassport.com
 - DOMAIN,csgo.wmsj.cn
 - DOMAIN,dl.steam.clngaa.com
@@ -31,6 +32,7 @@ payload:
 - DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 - DOMAIN,gog-cdn-lumen.secure2.footprint.net
 - DOMAIN,grpc.biliapi.net
+- DOMAIN,gstore.val.manlaxy.com
 - DOMAIN,hmrz.wo.cn
 - DOMAIN,id.mail.wo.cn
 - DOMAIN,intel-cache.m.iqiyi.com
@@ -425,6 +427,7 @@ payload:
 - DOMAIN-SUFFIX,fengkongcloud.com
 - DOMAIN-SUFFIX,filelist.io
 - DOMAIN-SUFFIX,fir.im
+- DOMAIN-SUFFIX,focuschina.com
 - DOMAIN-SUFFIX,foxmail.com
 - DOMAIN-SUFFIX,frdic.com
 - DOMAIN-SUFFIX,fresh-ideas.cc
@@ -714,6 +717,7 @@ payload:
 - DOMAIN-SUFFIX,lxdns.com
 - DOMAIN-SUFFIX,lztr.me
 - DOMAIN-SUFFIX,m-team.cc
+- DOMAIN-SUFFIX,made-in-china.com
 - DOMAIN-SUFFIX,madsrevolution.net
 - DOMAIN-SUFFIX,mam.netease.com
 - DOMAIN-SUFFIX,maoyan.com
@@ -730,6 +734,7 @@ payload:
 - DOMAIN-SUFFIX,mi-img.com
 - DOMAIN-SUFFIX,mi.com
 - DOMAIN-SUFFIX,miaopai.com
+- DOMAIN-SUFFIX,micstatic.com
 - DOMAIN-SUFFIX,migucloud.com
 - DOMAIN-SUFFIX,miguvideo.com
 - DOMAIN-SUFFIX,minitiao.com
@@ -939,6 +944,7 @@ payload:
 - DOMAIN-SUFFIX,toutiaohao.net
 - DOMAIN-SUFFIX,toutiaoimg.com
 - DOMAIN-SUFFIX,toutiaopage.com
+- DOMAIN-SUFFIX,trademessenger.com
 - DOMAIN-SUFFIX,trip.com
 - DOMAIN-SUFFIX,trontv.com
 - DOMAIN-SUFFIX,ttmeiju.com
@@ -956,6 +962,7 @@ payload:
 - DOMAIN-SUFFIX,uxengine.net
 - DOMAIN-SUFFIX,v-56.com
 - DOMAIN-SUFFIX,v.smtcdns.com
+- DOMAIN-SUFFIX,vemic.com
 - DOMAIN-SUFFIX,vg.com
 - DOMAIN-SUFFIX,videocc.net
 - DOMAIN-SUFFIX,vip.com
