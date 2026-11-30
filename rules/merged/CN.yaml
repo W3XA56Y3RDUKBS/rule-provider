@@ -1127,4 +1127,5 @@ payload:
 - IP-CIDR6,2a0b:b581::/48,no-resolve
 - IP-CIDR6,2a0b:b582::/48,no-resolve
 - IP-CIDR6,2a0b:b583::/48,no-resolve
+- PROCESS-NAME-REGEX,(?i)^tailscale(d|-ipn)?(\.exe)?$
 - PROCESS-NAME-REGEX,(?i)zerotier-one_x64.*exe
