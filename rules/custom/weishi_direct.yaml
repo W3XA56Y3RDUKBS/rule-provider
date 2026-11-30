@@ -8,7 +8,7 @@ payload:
   - DOMAIN-SUFFIX,ntp.ubuntu.com
   - DOMAIN-KEYWORD,quickconnect
   - PROCESS-NAME-REGEX,(?i)zerotier-one_x64.*exe
-
+  - PROCESS-NAME-REGEX,(?i)^tailscale(d|-ipn)?(\.exe)?$
 
   - DOMAIN-SUFFIX,s3-video-stream-xiaohongshu.sg.cdn.weishivps001.top
   - DOMAIN-SUFFIX,gladys-upload.tools.paralleldata.tech
