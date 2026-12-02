@@ -7,15 +7,95 @@ payload:
   - DOMAIN-KEYWORD,oddba
   - DOMAIN-SUFFIX,ntp.ubuntu.com
   - DOMAIN-KEYWORD,quickconnect
-  - PROCESS-NAME-REGEX,(?i)zerotier-one_x64.*exe
-  - PROCESS-NAME-REGEX,(?i)^tailscale(d|-ipn)?(\.exe)?$
 
+  # ==============================
+  # ZeroTier
+  # ==============================
+  - PROCESS-NAME-REGEX,(?i)^zerotier-one.*$
+
+  # ==============================
+  # Tailscale
+  # ==============================
+  - PROCESS-NAME-REGEX,(?i)^tailscale(d|-ipn)?(\.exe)?$
+  - PROCESS-NAME,Tailscale
+
+  # ==============================
+  # UU远程 - Windows
+  # ==============================
+  - PROCESS-NAME-REGEX,(?i)^gameviewer[\w-]*(\.exe)?$
+  - PROCESS-PATH-REGEX,(?i)\\uuremote\\
+
+  # UU远程 - Windows / macOS 公共组件
+  - PROCESS-NAME-REGEX,(?i)^uuyc-[\w-]+(\.exe)?$
+
+  # ==============================
+  # UU远程 - macOS
+  # ==============================
+  - PROCESS-NAME-REGEX,(?i)^uuremote(daemon|service|server|updater|helper)?(\.exe)?$
+  - PROCESS-PATH-REGEX,(?i)/UURemote\.app/
+  - PROCESS-PATH-REGEX,(?i)/UU远程\.app/
+
+  # ==============================
+  # UU远程 - Android
+  # ==============================
+  - PROCESS-NAME,com.netease.uuremote
+  - PROCESS-NAME-REGEX,^com\.netease\.uuremote(:.*)?$
+
+  # ==============================
+  # UU远程 - 核心信令及中继
+  # ==============================
+  - DOMAIN-SUFFIX,nrd.nie.163.com
+  - DOMAIN-SUFFIX,gameviewer.com
+  - DOMAIN-SUFFIX,gameviewer.cn
+
+  # 官网、控制台及客服
+  - DOMAIN-SUFFIX,uuyc.163.com
+  - DOMAIN,uuyc.webapp.163.com
+  - DOMAIN,uuyc-aide-customer.webapp.163.com
+  - DOMAIN,gameviewer.qiyukf.com
+
+  # P2P打洞、出口IP探测、HTTPDNS
+  - DOMAIN,whoami-ipv4.nie.netease.com
+  - DOMAIN,whoami-ipv6.nie.netease.com
+  - DOMAIN,whoami.nie.netease.com
+  - DOMAIN,who.nie.netease.com
+  - DOMAIN,httpdns.nie.netease.com
+
+  # 静态资源及CDN
+  - DOMAIN,uuyc.res.netease.com
+  - DOMAIN,gv.res.netease.com
+  - DOMAIN,gv.163.com
+  - DOMAIN,uuyc.v.netease.com
+  - DOMAIN,uuyc-res.fp.ps.netease.com
+  - DOMAIN,nrd-file.fp.ps.netease.com
+  - DOMAIN,nrd-ugc.fp.ps.netease.com
+
+  # 软件更新及下载
+  - DOMAIN,adl.netease.com
+  - DOMAIN-SUFFIX,gdl.netease.com
+  - DOMAIN,unisdk.update.netease.com
+
+  # 网易云信、设备在线状态及消息推送
+  - DOMAIN,nrd-nim-web-chat.webapp.163.com
+  - DOMAIN,weblink.netease.im
+  - DOMAIN,lbs.netease.im
+  - DOMAIN,lbs-sdk.netease.im
+  - DOMAIN,abt-online.netease.im
+  - DOMAIN,sdkgate.pushv3.netease.com
+  - DOMAIN,sdkgate.pushv3.easebar.com
+
+  # 遥测、反馈及崩溃上报（非必要）
+  # - DOMAIN,fcount-api.webapp.163.com
+  # - DOMAIN,feedback-web.webapp.163.com
+  # - DOMAIN,feedback-system.webapp.163.com
+  # - DOMAIN,sentry.netease.com
+
+  # ==============================
+  # 其他自定义直连规则
+  # ==============================
   - DOMAIN-SUFFIX,s3-video-stream-xiaohongshu.sg.cdn.weishivps001.top
   - DOMAIN-SUFFIX,gladys-upload.tools.paralleldata.tech
   - DOMAIN-SUFFIX,yg1.ygkkk.dpdns.org
   - DOMAIN-SUFFIX,www.visa.com.sg
-  - DOMAIN-KEYWORD,weishi
-
   - DOMAIN-SUFFIX,docker.1panel.live
-
   - DOMAIN-SUFFIX,search.lmstudio.ai
