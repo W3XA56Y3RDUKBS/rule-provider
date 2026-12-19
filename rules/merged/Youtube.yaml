@@ -23,11 +23,13 @@ payload:
 - DOMAIN-SUFFIX,chaturbate.com
 - DOMAIN-SUFFIX,comments.app
 - DOMAIN-SUFFIX,contest.com
+- DOMAIN-SUFFIX,contest.dev
 - DOMAIN-SUFFIX,cursor.sh
 - DOMAIN-SUFFIX,dditscdn.com
 - DOMAIN-SUFFIX,emby.wtf
 - DOMAIN-SUFFIX,ext-twitch.tv
 - DOMAIN-SUFFIX,fanbox.cc
+- DOMAIN-SUFFIX,fragment.com
 - DOMAIN-SUFFIX,googlevideo.com
 - DOMAIN-SUFFIX,graph.org
 - DOMAIN-SUFFIX,gvt2.com
@@ -38,6 +40,7 @@ payload:
 - DOMAIN-SUFFIX,jtvnw.net
 - DOMAIN-SUFFIX,legra.ph
 - DOMAIN-SUFFIX,livejasmin.com
+- DOMAIN-SUFFIX,magic.org
 - DOMAIN-SUFFIX,mbrx.app
 - DOMAIN-SUFFIX,missav.com
 - DOMAIN-SUFFIX,netflav.com
@@ -70,6 +73,8 @@ payload:
 - DOMAIN-SUFFIX,telegramdownload.com
 - DOMAIN-SUFFIX,telesco.pe
 - DOMAIN-SUFFIX,tg.dev
+- DOMAIN-SUFFIX,ton.org
+- DOMAIN-SUFFIX,toncenter.com
 - DOMAIN-SUFFIX,ttvnw.net
 - DOMAIN-SUFFIX,tv.apple.com
 - DOMAIN-SUFFIX,twimg.co
@@ -112,6 +117,7 @@ payload:
 - IP-CIDR,149.154.160.0/20
 - IP-CIDR,149.154.160.0/20,no-resolve
 - IP-CIDR,185.76.151.0/24,no-resolve
+- IP-CIDR,194.221.250.50/32,no-resolve
 - IP-CIDR,196.55.216.167/32
 - IP-CIDR,196.55.216.167/32,no-resolve
 - IP-CIDR,5.28.192.0/18
