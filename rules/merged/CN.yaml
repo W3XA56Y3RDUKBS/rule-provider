@@ -31,6 +31,7 @@ payload:
 - DOMAIN,download4.epicgames.com
 - DOMAIN,enrichgw.10010.com
 - DOMAIN,epicgames-download1.akamaized.net
+- DOMAIN,forward.weishisparrow.top
 - DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 - DOMAIN,gameviewer.qiyukf.com
 - DOMAIN,gog-cdn-lumen.secure2.footprint.net
@@ -61,6 +62,8 @@ payload:
 - DOMAIN,opencloud.wostore.cn
 - DOMAIN,origin-a.akamaihd.net
 - DOMAIN,packagespc.xboxlive.com
+- DOMAIN,s3.weishi.fun
+- DOMAIN,s3.weishisparrow.top
 - DOMAIN,sdkgate.pushv3.easebar.com
 - DOMAIN,sdkgate.pushv3.netease.com
 - DOMAIN,ssl-lvlt.cdn.ea.com
@@ -112,7 +115,6 @@ payload:
 - DOMAIN-KEYWORD,torrent
 - DOMAIN-KEYWORD,tracker
 - DOMAIN-KEYWORD,vpimg
-- DOMAIN-KEYWORD,weishi
 - DOMAIN-KEYWORD,xiami
 - DOMAIN-KEYWORD,xiaomi
 - DOMAIN-SUFFIX,00cdn.com
@@ -881,10 +883,12 @@ payload:
 - DOMAIN-SUFFIX,s3-video-stream-xiaohongshu.sg.cdn.weishivps001.top
 - DOMAIN-SUFFIX,sandai.net
 - DOMAIN-SUFFIX,sankuai.com
+- DOMAIN-SUFFIX,scg.weishi.fun
 - DOMAIN-SUFFIX,sdbits.org
 - DOMAIN-SUFFIX,search.lmstudio.ai
 - DOMAIN-SUFFIX,segmentfault.com
 - DOMAIN-SUFFIX,sf-express.com
+- DOMAIN-SUFFIX,sg.weishi.fun
 - DOMAIN-SUFFIX,sgsic.com
 - DOMAIN-SUFFIX,sharkpt.net
 - DOMAIN-SUFFIX,shlsyb.com
@@ -1014,6 +1018,8 @@ payload:
 - DOMAIN-SUFFIX,weidian.com
 - DOMAIN-SUFFIX,weiphone.com
 - DOMAIN-SUFFIX,weiphone.net
+- DOMAIN-SUFFIX,weishi.store
+- DOMAIN-SUFFIX,weishivps001.top
 - DOMAIN-SUFFIX,weixin.com
 - DOMAIN-SUFFIX,weiyun.com
 - DOMAIN-SUFFIX,wetv.vip

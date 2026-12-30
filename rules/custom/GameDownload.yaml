@@ -37,7 +37,6 @@ payload:
   - DOMAIN-SUFFIX,cache13-par1.steamcontent.com
   - DOMAIN-SUFFIX,cache14-par1.steamcontent.com
   - AND,((DOMAIN-KEYWORD,cache),(DOMAIN-SUFFIX,steamcontent.com))
-  - DOMAIN-SUFFIX,cm.steampowered.com
   - DOMAIN-SUFFIX,steamserver.net
   - IP-CIDR,45.121.184.0/24
   - IP-CIDR,103.10.124.0/23

@@ -2,7 +2,13 @@ payload:
   - DOMAIN-SUFFIX,speed.neu6.edu.cn
   - DOMAIN-SUFFIX,lobechat.com
   # - DOMAIN-KEYWORD,cloudflarestorage
-  - DOMAIN-KEYWORD,weishi
+  - DOMAIN-SUFFIX,sg.weishi.fun
+  - DOMAIN-SUFFIX,scg.weishi.fun
+  - DOMAIN-SUFFIX,weishivps001.top
+  - DOMAIN-SUFFIX,weishi.store
+  - DOMAIN,s3.weishi.fun
+  - DOMAIN,s3.weishisparrow.top
+  - DOMAIN,forward.weishisparrow.top
   - DOMAIN-KEYWORD,cmdw
   - DOMAIN-KEYWORD,oddba
   - DOMAIN-SUFFIX,ntp.ubuntu.com

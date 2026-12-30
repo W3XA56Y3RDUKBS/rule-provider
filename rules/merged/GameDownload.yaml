@@ -37,6 +37,7 @@ payload:
 - DOMAIN,ext5-hkg1.steamserver.net
 - DOMAIN,ext6-hkg1.steamserver.net
 - DOMAIN,ext7-hkg1.steamserver.net
+- DOMAIN,forward.weishisparrow.top
 - DOMAIN,gamedownloads-rockstargames-com.akamaized.net
 - DOMAIN,gameviewer.qiyukf.com
 - DOMAIN,gog-cdn-lumen.secure2.footprint.net
@@ -50,6 +51,8 @@ payload:
 - DOMAIN,nrd-ugc.fp.ps.netease.com
 - DOMAIN,origin-a.akamaihd.net
 - DOMAIN,packagespc.xboxlive.com
+- DOMAIN,s3.weishi.fun
+- DOMAIN,s3.weishisparrow.top
 - DOMAIN,sdkgate.pushv3.easebar.com
 - DOMAIN,sdkgate.pushv3.netease.com
 - DOMAIN,ssl-lvlt.cdn.ea.com
@@ -76,7 +79,6 @@ payload:
 - DOMAIN-KEYWORD,cmdw
 - DOMAIN-KEYWORD,oddba
 - DOMAIN-KEYWORD,quickconnect
-- DOMAIN-KEYWORD,weishi
 - DOMAIN-SUFFIX,cache1-hkg1.steamcontent.com
 - DOMAIN-SUFFIX,cache1-par1.steamcontent.com
 - DOMAIN-SUFFIX,cache10-hkg1.steamcontent.com
@@ -109,7 +111,6 @@ payload:
 - DOMAIN-SUFFIX,cache9-par1.steamcontent.com
 - DOMAIN-SUFFIX,cdn.blizzard.com
 - DOMAIN-SUFFIX,cdn.ubi.com
-- DOMAIN-SUFFIX,cm.steampowered.com
 - DOMAIN-SUFFIX,dl.playstation.net
 - DOMAIN-SUFFIX,docker.1panel.live
 - DOMAIN-SUFFIX,dyn.riotcdn.net
@@ -124,12 +125,16 @@ payload:
 - DOMAIN-SUFFIX,ntp.ubuntu.com
 - DOMAIN-SUFFIX,pdl.wow.battlenet.com.cn
 - DOMAIN-SUFFIX,s3-video-stream-xiaohongshu.sg.cdn.weishivps001.top
+- DOMAIN-SUFFIX,scg.weishi.fun
 - DOMAIN-SUFFIX,search.lmstudio.ai
+- DOMAIN-SUFFIX,sg.weishi.fun
 - DOMAIN-SUFFIX,speed.neu6.edu.cn
 - DOMAIN-SUFFIX,steampipe.akamaized.net
 - DOMAIN-SUFFIX,steamserver.net
 - DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com
 - DOMAIN-SUFFIX,uuyc.163.com
+- DOMAIN-SUFFIX,weishi.store
+- DOMAIN-SUFFIX,weishivps001.top
 - DOMAIN-SUFFIX,www.visa.com.sg
 - DOMAIN-SUFFIX,yg1.ygkkk.dpdns.org
 - IP-CIDR,103.10.124.0/23

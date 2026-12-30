@@ -15,3 +15,7 @@ payload:
   - DOMAIN-SUFFIX,public-ws-ubiservices.ubi.com
   - DOMAIN-KEYWORD,just-dance
   - DOMAIN-KEYWORD,justdance
+
+  # Steam overseas Connection Managers (login / Friends / Cloud Save signaling)
+  - DOMAIN-SUFFIX,cm.steampowered.com
+  - DOMAIN-REGEX,^cm[a-z0-9-]*\.steamserver\.net$
