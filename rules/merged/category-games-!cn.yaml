@@ -72,6 +72,7 @@ payload:
 - DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
 - DOMAIN-SUFFIX,blzmedia-a.akamaihd.net
 - DOMAIN-SUFFIX,blznav.akamaized.net
+- DOMAIN-SUFFIX,blzstatic.com
 - DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net
 - DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
 - DOMAIN-SUFFIX,bnetshopus.akamaized.net
